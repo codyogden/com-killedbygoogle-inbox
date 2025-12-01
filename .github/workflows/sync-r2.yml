@@ -1,4 +1,5 @@
 name: Sync Assets to Cloudflare R2
+description: Syncs assets/images and assets/videos directories to Cloudflare R2 bucket com-killedbygoogle-static in inbox/assets/images and inbox/assets/videos respectively. Runs on every push to main branch.
 
 on:
   push:
